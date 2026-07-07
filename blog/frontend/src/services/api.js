@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://blog-web-production-43ed.up.railway.app/api";
 
 // Auth
 export const register = async (user) => {
